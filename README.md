@@ -1,7 +1,5 @@
 # Hotel AI Concierge SaaS
 
-This repo contains the **hotel-ai-saas** production-oriented architecture.
-
 Phase 1 MVP lives under:
 - `hotel-ai-saas/backend`
 - `hotel-ai-saas/frontend`
