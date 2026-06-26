@@ -1,4 +1,4 @@
-simport React from 'react';
+import React from 'react';
 import { Link, Routes, Route } from 'react-router-dom';
 import Dashboard from './pages/Dashboard.jsx';
 import Analytics from './pages/Analytics.jsx';
