@@ -1,0 +1,31 @@
+{
+  "name": "hotel-ai-saas-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "openai": "^5.17.1",
+    "@prisma/client": "^6.3.1",
+    "prisma": "^6.3.1"
+  },
+  "prisma": {
+    "schema": "../prisma/schema.prisma"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
+

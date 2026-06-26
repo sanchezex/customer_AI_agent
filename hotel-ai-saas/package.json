@@ -1,0 +1,14 @@
+{
+  "name": "hotel-ai-saas",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm -w backend run dev",
+    "frontend": "npm -w frontend run dev",
+    "backend": "npm -w backend run dev"
+  }
+}
+

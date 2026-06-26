@@ -1,0 +1,25 @@
+{
+  "hotelName": "Sunrise Hotel",
+  "location": "Nairobi",
+  "checkIn": "2PM",
+  "checkOut": "10AM",
+
+  "rooms": [
+    {
+      "name": "Standard",
+      "price": 5000
+    },
+    {
+      "name": "Deluxe",
+      "price": 8000
+    }
+  ],
+
+  "services": [
+    "Restaurant",
+    "WiFi",
+    "Airport Transfer",
+    "Conference Hall"
+  ]
+}
+

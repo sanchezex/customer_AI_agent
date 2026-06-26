@@ -1,0 +1,15 @@
+{
+  "name": "hotel-ai-saas-root",
+  "private": true,
+  "workspaces": [
+    "hotel-ai-saas/frontend",
+    "hotel-ai-saas/backend"
+  ],
+  "scripts": {
+    "dev": "npm -w hotel-ai-saas-backend run dev",
+    "frontend": "npm -w hotel-ai-saas-frontend run dev",
+    "backend": "npm -w hotel-ai-saas-backend run dev"
+  }
+}
+
+
